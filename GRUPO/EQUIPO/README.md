@@ -7,7 +7,7 @@
 | Member | Boleta | Contributions |
 |---|---|---|
 | Molina Zavaleta Angie Lalaine · 2024340322 | @angiezains | TODO (e.g. ER/EER, DDL, backend, deployment) |
-| Salinas Garcia Hugo Ramses · 2026630341 | @RamsesSalinas333 | TODO |
+| Salinas Garcia Hugo Ramses · 2026630341 | [@RamsesSalinas333](https://github.com/RamsesSalinas333) | TODO |
 
 ## Projects
 
