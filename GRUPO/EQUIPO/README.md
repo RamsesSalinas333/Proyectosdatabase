@@ -6,15 +6,14 @@
 
 | Member | Boleta | Contributions |
 |---|---|---|
-| TODO name | TODO | TODO (e.g. ER/EER, DDL, backend, deployment) |
-| TODO name | TODO | TODO |
-| TODO name | TODO | TODO |
+| Molina Zavaleta Angie Lalaine · 2024340322 | @angiezains | TODO (e.g. ER/EER, DDL, backend, deployment) |
+| Salinas Garcia Hugo Ramses · 2026630341 | @RamsesSalinas333 | TODO |
 
 ## Projects
 
 | | Own project | Assigned data warehouse |
 |---|---|---|
-| Name | D'tailing Auto | TODO: Sismos / Agua CDMX / Obra pública |
+| Name | D'tailing Auto | Sismos |
 | Sheet | [propio/ficha.md](propio/ficha.md) | [asignado/ficha.md](asignado/ficha.md) |
 | Public URL | TODO | n/a |
 | Repository / tag | TODO commit or tag | TODO fork + commit or tag |
